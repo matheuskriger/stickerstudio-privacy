@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Sticker Studio</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f6fbf9;
+            --card: #ffffff;
+            --text: #171d1b;
+            --muted: #4a635e;
+            --accent: #006a5b;
+            --border: #dce5e2;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f1513;
+                --card: #171f1d;
+                --text: #dee4e1;
+                --muted: #b1ccc6;
+                --accent: #53dbc4;
+                --border: #2a3633;
+            }
+        }
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px 24px;
+        }
+        h1, h2 {
+            color: var(--accent);
+            line-height: 1.3;
+        }
+        h1 { margin-top: 0; font-size: 1.75rem; }
+        h2 { margin-top: 1.5rem; font-size: 1.15rem; }
+        p, li { color: var(--text); }
+        .meta { color: var(--muted); font-size: 0.92rem; }
+        a { color: var(--accent); }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Política de Privacidade — Sticker Studio</h1>
+    <p class="meta">Aplicativo: <strong>Sticker Studio</strong> (<code>com.mkdev.stickerstudio</code>) • Última atualização: 03 de dezembro de 2026</p>
+
+    <p>
+        Esta Política de Privacidade descreve como o aplicativo <strong>Sticker Studio</strong>, desenvolvido por
+        <strong>Matheus Kriger (MKDev)</strong>, trata as informações durante o uso do aplicativo.
+    </p>
+
+    <h2>1. Coleta e Armazenamento de Dados</h2>
+    <p>
+        O <strong>Sticker Studio</strong> funciona localmente no seu dispositivo. Nós <strong>não coletamos, não armazenamos em servidores externos e não vendemos</strong> dados pessoais, fotos ou figurinhas criadas por você.
+    </p>
+    <ul>
+        <li>Não há criação de conta ou login.</li>
+        <li>O aplicativo pode exibir anúncios em tela cheia (via Google AdMob) ao exportar pacotes para o WhatsApp, sendo possível removê-los mediante compra única dentro do app pelo Google Play.</li>
+        <li>Todas as imagens importadas, figurinhas geradas e pacotes criados permanecem armazenados exclusivamente na memória local do seu aparelho.</li>
+    </ul>
+
+    <h2>2. Permissões Utilizadas</h2>
+    <ul>
+        <li><strong>Câmera (<code>android.permission.CAMERA</code>):</strong> solicitada apenas quando você opta por tirar uma foto dentro do aplicativo para criar uma figurinha. As fotos capturadas são processadas localmente e não são enviadas para terceiros.</li>
+        <li><strong>Seleção de imagens e vídeos da Galeria:</strong> realizada por meio do seletor oficial do Android (Photo Picker / seletor de conteúdo), concedendo acesso somente aos arquivos que você escolher.</li>
+        <li><strong>Acesso à Internet (<code>android.permission.INTERNET</code>):</strong> utilizado apenas quando você informa manualmente um link de GIF para baixá-lo e convertê-lo em figurinha animada localmente no aparelho, além do uso local do modelo on-device do Google ML Kit.</li>
+    </ul>
+
+    <h2>3. Processamento de Imagens no Dispositivo</h2>
+    <p>
+        A remoção automática de fundo utiliza o recurso de segmentação do <strong>Google ML Kit</strong> executado localmente no dispositivo (on-device). As imagens não são enviadas a servidores nossos para edição.
+    </p>
+
+    <h2>4. Anúncios e Compras no Aplicativo (Google AdMob e Google Play)</h2>
+    <p>
+        Para usuários gratuitos, o aplicativo utiliza o <strong>Google AdMob</strong> para exibir anúncios intersticiais ao exportar pacotes para o WhatsApp. O SDK do Google AdMob pode utilizar o ID de publicidade do dispositivo e informações técnicas básicas para exibição e prevenção de fraudes de anúncios.
+    </p>
+    <p>
+        A opção paga de remoção de anúncios (<strong>Remover Anúncios</strong>) é processada diretamente pelo sistema oficial de faturamento do <strong>Google Play Billing</strong>; não temos acesso nem armazenamos dados de cartão de crédito ou informações financeiras.
+    </p>
+
+    <h2>5. Integração com WhatsApp e WhatsApp Business</h2>
+    <p>
+        Quando você escolhe exportar ou atualizar um pacote de figurinhas, o aplicativo disponibiliza os arquivos WebP e metadados do pacote localmente por meio de um <code>ContentProvider</code> exclusivamente para os aplicativos <strong>WhatsApp</strong> ou <strong>WhatsApp Business</strong> instalados no seu aparelho.
+    </p>
+
+    <h2>6. Exclusão de Dados</h2>
+    <p>
+        Você pode excluir figurinhas e pacotes a qualquer momento diretamente dentro do aplicativo, ou apagar todos os dados locais desinstalando o aplicativo nas configurações do Android.
+    </p>
+
+    <h2>7. Contato</h2>
+    <p>
+        Em caso de dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail:
+        <a href="mailto:matheuskriger@gmail.com">matheuskriger@gmail.com</a>.
+    </p>
+</main>
+</body>
+</html>
